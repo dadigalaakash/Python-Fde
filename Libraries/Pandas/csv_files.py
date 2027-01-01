@@ -14,3 +14,14 @@ print("="*50)
 
 df=pd.read_csv("students.csv")
 print(df)
+
+print("="*50)
+
+df.to_excel("students.xlsx",index=False)
+print("--------------Excel Created Successfully------------")
+
+print("="*50)
+
+df=pd.read_excel("students.xlsx")
+print(df)
+
